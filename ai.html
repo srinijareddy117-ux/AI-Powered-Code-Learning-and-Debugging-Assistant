@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Code Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #007bff;
+        }
+        .input-section, .output-section {
+            margin-bottom: 20px;
+        }
+        textarea {
+            width: 100%;
+            height: 200px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            resize: vertical;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-right: 10px;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        .output-area {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 4px;
+            min-height: 100px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            border: 1px solid #ced4da;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Code Learning & Debugging Assistant</h1>
+
+        <div class="input-section">
+            <h2>Your Code / Question</h2>
+            <textarea id="codeInput" placeholder="Paste your code here for debugging, or ask a question about a programming concept..."></textarea>
+            <button onclick="analyzeCode()">Analyze Code</button>
+            <button onclick="learnConcept()">Explain Concept</button>
+        </div>
+
+        <div class="output-section">
+            <h2>AI Assistant Response</h2>
+            <div id="outputArea" class="output-area">
+                Your AI assistant's response will appear here.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function analyzeCode() {
+            const code = document.getElementById('codeInput').value;
+            // In a real application, this would send the code to a backend AI service
+            // and display the response in outputArea.
+            document.getElementById('outputArea').innerText = "Analyzing code... (AI integration needed)";
+            console.log("Code to analyze:", code);
+        }
+
+        function learnConcept() {
+            const query = document.getElementById('codeInput').value;
+            // In a real application, this would send the query to a backend AI service
+            // and display the explanation in outputArea.
+            document.getElementById('outputArea').innerText = "Searching for concept explanation... (AI integration needed)";
+            console.log("Concept query:", query);
+        }
+    </script>
+</body>
+</html>
